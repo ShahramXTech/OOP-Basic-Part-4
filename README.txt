@@ -82,6 +82,6 @@ public:
 ┌──────────────────────────────────────────────┐
 │  Name    : Shahram Tariq                     │
 │  GitHub  : @ShahramXTech                     │
-│ │ Software Engineering │
+│ │ Software Engineer  │
 │                       
 └──────────────────────────────────────────────┘
